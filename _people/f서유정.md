@@ -1,17 +1,6 @@
 ---
-title: "서유정"
-author: "서유정"
-categories: people
-tags: [Graduate]
-image: People/YoojeongSeo.jpg
+layout: null
 ---
-
-## 서유정 (Yoojeong Seo)
-
-* **2026. 03 - Present**: M.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
-
-* **2022. 03 - 2026. 02**: B.S. Mechatronics Engineering, Incheon National University, Incheon, Korea
-
-* Research Interests: Missile Guidance, Reinforcement Learning
-
-* Contacts: yunjung0916@gmail.com
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url={{ '/Member' | relative_url }}">
+<a href="{{ '/Member' | relative_url }}">Member</a>

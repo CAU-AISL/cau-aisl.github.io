@@ -3,14 +3,14 @@
 ## GitHub에서 내용 추가·수정하기
 
 1. [연구실 저장소](https://github.com/CAU-AISL/cau-aisl.github.io/tree/gh-pages)에서 브랜치가 `gh-pages`인지 확인합니다.
-2. 기존 내용을 고칠 때는 아래 표의 파일을 열고 연필 아이콘을 누릅니다. 새 글이나 구성원은 같은 폴더의 기존 파일을 복사한 뒤 **Add file → Create new file**에서 새 이름으로 작성합니다. 사진은 해당 이미지 폴더에서 **Add file → Upload files**로 올립니다.
+2. 기존 내용을 고칠 때는 아래 표의 파일을 열고 연필 아이콘을 누릅니다. 새 게시글은 같은 폴더의 기존 파일을 복사한 뒤 **Add file → Create new file**에서 새 이름으로 작성합니다. 사진은 해당 이미지 폴더에서 **Add file → Upload files**로 올립니다.
 3. **Commit changes**로 저장합니다. 별도 브랜치에서 작업했다면 변경 사항을 `gh-pages`에 병합합니다. 저장소의 **Actions → Deploy Jekyll site to Pages**가 성공하면 홈페이지에서 확인할 수 있습니다. 웹에서 편집할 때는 로컬 Ruby 설치가 필요 없습니다.
 
 | 메뉴 | 수정할 파일 | 추가·수정 방법 |
 |---|---|---|
-| People → Professor | [교수님 이력](pages/people.md), [프로필 상단](%5Flayouts/people.html) | 학력·경력·학회 활동은 이력 파일에서 수정합니다. 이름·소속·직위·이메일은 프로필 상단에서 수정합니다. 사진은 `assets/img/professor.jpeg`입니다. |
-| People → Member | [재학생 폴더](_people/) | 한 사람당 파일 한 개입니다. 기존 파일을 복사해 이름·이력·연구 관심사·연락처를 바꿉니다. `categories: people`을 유지하고 대학원생은 `tags: [Graduate]`, 학부생은 `tags: [Undergraduate]`로 지정합니다. 사진은 `assets/img/People/`에 올리고 `image: People/파일명.jpg`로 연결합니다. |
-| People → Alumni | [졸업생 폴더](_alumni/) | 졸업생 파일을 복사해 졸업일·학위·진로·논문을 기입합니다. 재학생이 졸업하면 해당 파일을 이 폴더로 옮기고 `tags: [Alumni]`로 바꾸면 재학생 목록에서도 빠집니다. |
+| People → Professor | [구성원 편집](pages/people.md) | 상단 professor에서 이름·사진·소속·이메일을, 하단 본문에서 학력과 경력을 수정합니다. |
+| People → Member | [구성원 편집](pages/people.md) | members에서 한 사람의 항목을 복사해 이름·사진·소개를 수정합니다. group은 Graduate 또는 Undergraduate입니다. |
+| People → Alumni | [구성원 편집](pages/people.md) | alumni에서 이름과 소개를 수정합니다. 졸업 시 members의 항목을 alumni로 옮기고 소개를 갱신합니다. |
 | Research | [연구 분야 목록](pages/research.md) | 연구 분야를 추가할 때는 `- id:`로 시작하는 블록 전체를 복사하고 고유한 ID, 제목, 이미지 경로·설명, 세부 주제를 바꿉니다. 한 분야에 세부 주제만 추가할 때는 `topics` 아래의 `title`·`description` 한 쌍을 복사합니다. 첫 화면의 연구 카드는 별도로 [홈 레이아웃](_layouts/home.html)에서 수정합니다. |
 | Project | [과제 목록](pages/project.md) | 진행 과제는 `Ongoing Projects`, 종료 과제는 `Past Project Lists`의 `projects` 아래에 추가합니다. 기존 과제 한 건을 복사해 `agency`(기관 약칭), `sponsor`(지원기관·사업), `title`(과제명), `period`(기간)를 바꿉니다. 종료 시 해당 항목을 아래 그룹으로 옮깁니다. |
 | Publication → Journal | [저널 원본](pages/journal.md) | 국제·국내 저널의 해당 제목 아래에 기존 서지 형식으로 `1.` 항목을 추가합니다. 논문 제목의 따옴표와 DOI 표기를 기존 항목처럼 쓰면 화면에서 제목과 DOI가 구분됩니다. |
@@ -22,7 +22,7 @@
 | Board → Gallery | [갤러리 글](pages/board/gallery/), [사진 폴더](assets/img/Gallery/) | 사진 폴더에 행사별 폴더를 만들어 사진을 올립니다. 기존 갤러리 글을 복사해 제목·날짜·작성자를 수정합니다. 상단의 `img`에는 `행사폴더/대표사진.jpg`, 본문의 각 사진에는 `/assets/img/Gallery/행사폴더/사진.jpg`를 입력합니다. |
 | Contact | [연락처·지도](pages/contact.md) | 주소·전화·이메일을 수정합니다. 전화와 이메일은 표시 문구와 링크(`tel:`, `mailto:`)를 함께 바꿉니다. 위치를 옮기면 지도 `iframe`의 `src`와 **Open in Google Maps** 링크를 함께 바꿉니다. 홈의 연락처와 하단 이메일도 변경할 때는 [홈 레이아웃](_layouts/home.html)과 [푸터](_includes/home-footer.html)를 확인합니다. |
 
-저널·학회·공지·갤러리·구성원은 기존 파일과 형식으로 업데이트합니다. 특허는 전용 파일 `pages/patent.md`에 기존 형식으로 추가합니다. Research와 Project의 목록은 각 페이지의 Markdown 파일 상단에서 관리합니다. YAML 항목을 복사할 때는 들여쓰기를 유지하고, 이미지 경로는 실제 파일명과 확장자의 대소문자까지 맞춥니다.
+저널·학회·공지·갤러리는 기존 파일과 형식으로 업데이트합니다. 특허는 전용 파일 `pages/patent.md`에 기존 형식으로 추가합니다. Research와 Project의 목록은 각 페이지의 Markdown 파일 상단에서 관리합니다. YAML 항목을 복사할 때는 들여쓰기를 유지하고, 이미지 경로는 실제 파일명과 확장자의 대소문자까지 맞춥니다.
 
 ## 내 컴퓨터에서 전체 홈페이지 미리보기
 

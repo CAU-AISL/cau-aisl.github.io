@@ -1,8 +1,9 @@
-﻿<article class="people-profile-row{% if page.header == 'Alumni' %} people-profile-row-alumni{% endif %}">
+<article class="people-profile-row{% if page.header == 'Alumni' %} people-profile-row-alumni{% endif %}">
   {% unless page.header == 'Alumni' %}
-    {% include people-portrait.html image=person.image name=person.title %}
+    {% include people-portrait.html image=person.image name=person.name %}
   {% endunless %}
   <div class="people-profile-description">
-    {{ person.content | markdownify | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' }}
+    <h3>{{ person.name | escape }}</h3>
+    {{ person.bio | markdownify }}
   </div>
 </article>

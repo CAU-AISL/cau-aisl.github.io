@@ -1,17 +1,6 @@
 ---
-title: "곽민기"
-author: "곽민기"
-categories: people
-tags: [Graduate]
-image: People/MingiKwag.jpg
+layout: null
 ---
-
-## 곽민기 (Mingi Kwag)
-
-* **2026. 03 - Present**: M.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
-
-* **2022. 03 - 2024. 02**: B.S. Mechanical Engineering, Sejong University, Seoul, Korea
-
-* Research Interests: Trajectory Optimization, Path Planning
-
-* Contacts: kmingi98@gmail.com
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url={{ '/Member' | relative_url }}">
+<a href="{{ '/Member' | relative_url }}">Member</a>
