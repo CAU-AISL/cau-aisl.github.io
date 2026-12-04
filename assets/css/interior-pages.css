@@ -102,11 +102,11 @@ body :where(h1, h2, h3, h4, h5, h6) { word-break: normal; overflow-wrap: break-w
 .aisl-inner .content-wrapper .pagecontent { font-size: 20px; line-height: 1.75; }
 .aisl-inner .content-wrapper .pagecontent p, .aisl-inner .content-wrapper .pagecontent li { font-size: inherit; }
 @media (min-width: 761px) {
-  .publication-source.is-enhanced > ol.domestic-conference > li {
+  .publication-source.is-enhanced > ol.domestic-publication > li {
     grid-template-columns: 30px minmax(0, 1fr) minmax(190px, .55fr) minmax(7em, max-content);
   }
 }
-.domestic-conference .paper-year { white-space: nowrap; }
+.domestic-publication .paper-year { white-space: nowrap; }
 
 @media (max-width: 1150px) {
   .section-heading { gap: 18px; }

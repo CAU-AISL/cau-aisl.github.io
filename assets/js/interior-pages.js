@@ -10,31 +10,31 @@
 
   // The Markdown citation remains the single source of truth. Unrecognized
   // citations stay intact instead of losing author, title or venue information.
-  function parseCitation(text, domesticConference) {
+  function parseCitation(text, domesticPublication) {
     const normalized = text.replace(/\s+/g, ' ').trim();
     const match = normalized.match(/^(.*?)\s*(?:["“]|''|‘‘)(.*?)(?:["“”]|''|[‘’]{2})\s*[,]?\s*(.*)$/);
     if (!match) return { title: normalized, authors: '', venue: '', citation: '', year: '', doi: '' };
     const remainder = match[3];
-    if (domesticConference) {
-      const date = remainder.match(/((?:19|20)\d{2}년\s*\d{1,2}월(?:\s*\d{1,2}일?(?:\s*[~–-]\s*(?:\d{1,2}월\s*)?\d{1,2}일)?)?)\.?$/);
+    if (domesticPublication) {
+      const date = remainder.match(/((?:19|20)\d{2}년(?:\.?\s*\d{1,2}월(?:\s*\d{1,2}일?(?:\s*[~–-]\s*(?:\d{1,2}월\s*)?\d{1,2}일)?)?)?)\.?$/);
       if (date) {
         return {
           title: match[2].replace(/[,\s]+$/, ''),
           authors: match[1].replace(/[,\s]+$/, ''),
           venue: remainder.slice(0, date.index).replace(/[,\s]+$/, ''),
-          citation: '', year: date[1], doi: ''
+          citation: '', year: date[1].replace(/년\.?\s*(?=\d)/, '년 '), doi: ''
         };
       }
     }
     const doi = remainder.match(/10\.\d{4,9}\/[^\s)]+/i)?.[0].replace(/[.,;]+$/, '') || '';
     const years = remainder.match(/\b(?:19|20)\d{2}\b/g);
     const year = years?.[0] || '';
-    const venueEnd = remainder.search(/,\s*(?:Vol\.?|No\.?|Issue|pp?\.|\d{4}\b|Under review|Accepted|In preparation)|\s*\(doi\s*:/i);
+    const venueEnd = remainder.search(/(?:^|,\s*)(?:Vol\.?|No\.?|Issue|pp?\.|\d{4}\b|Under review|Accepted|In preparation)|\s*\(doi\s*:/i);
     const venue = venueEnd < 0 ? remainder : remainder.slice(0, venueEnd);
-    const citation = (venueEnd < 0 ? '' : remainder.slice(venueEnd))
-      .replace(/\s*\(doi\s*:[^)]*\)\.?/gi, '')
-      .replace(year ? new RegExp(`(^|,\\s*)${year}\\s*,?\\s*`) : /$^/, '$1')
-      .replace(/^[,\s]+|[,\s]+$/g, '');
+    let citation = (venueEnd < 0 ? '' : remainder.slice(venueEnd))
+      .replace(/\s*\(doi\s*:[^)]*\)\.?/gi, '');
+    if (year) citation = citation.replace(new RegExp(`(^|,\\s*)${year}\\s*,?\\s*`), '$1');
+    citation = citation.replace(/^[,\s]+|[,\s]+$/g, '');
     return {
       title: match[2].replace(/[,\s]+$/, ''),
       authors: match[1].replace(/[,\s]+$/, ''),
@@ -96,11 +96,11 @@
         groups.push(group);
       }
       if (child.tagName !== 'OL' || !group) continue;
-      const domesticConference = /^Domestic Conference/i.test(group.label);
-      if (domesticConference) child.classList.add('domestic-conference');
+      const domesticPublication = /^Domestic (Conference|Journal)/i.test(group.label);
+      if (domesticPublication) child.classList.add('domestic-publication');
       for (const row of Array.from(child.children)) {
         const original = row.textContent.replace(/\s+/g, ' ').trim();
-        const data = parseCitation(original, domesticConference);
+        const data = parseCitation(original, domesticPublication);
         group.count++;
         const main = element('div', 'paper-main');
         main.append(element('h3', '', data.title));

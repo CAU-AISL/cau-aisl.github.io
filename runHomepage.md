@@ -13,9 +13,9 @@
 | People → Alumni | [졸업생 폴더](_alumni/) | 졸업생 파일을 복사해 졸업일·학위·진로·논문을 기입합니다. 재학생이 졸업하면 해당 파일을 이 폴더로 옮기고 `tags: [Alumni]`로 바꾸면 재학생 목록에서도 빠집니다. |
 | Research | [연구 분야 목록](_data/research.yml) | 연구 분야를 추가할 때는 `- id:`로 시작하는 블록 전체를 복사하고 고유한 ID, 제목, 이미지 경로·설명, 세부 주제를 바꿉니다. 한 분야에 세부 주제만 추가할 때는 `topics` 아래의 `title`·`description` 한 쌍을 복사합니다. 첫 화면의 연구 카드는 별도로 [홈 레이아웃](_layouts/home.html)에서 수정합니다. |
 | Project | [과제 목록](_data/projects.yml) | 진행 과제는 `Ongoing Projects`, 종료 과제는 `Past Project Lists`의 `projects` 아래에 추가합니다. 기존 과제 한 건을 복사해 `agency`(기관 약칭), `sponsor`(지원기관·사업), `title`(과제명), `period`(기간)를 바꿉니다. 종료 시 해당 항목을 아래 그룹으로 옮깁니다. |
-| Publication → Journals | [저널 원본](pages/publication.md) | 국제·국내 저널의 해당 제목 아래에 기존 서지 형식으로 `1.` 항목을 추가합니다. 논문 제목의 따옴표와 DOI 표기를 기존 항목처럼 쓰면 화면에서 제목과 DOI가 구분됩니다. |
+| Publication → Journal | [저널 원본](pages/journal.md) | 국제·국내 저널의 해당 제목 아래에 기존 서지 형식으로 `1.` 항목을 추가합니다. 논문 제목의 따옴표와 DOI 표기를 기존 항목처럼 쓰면 화면에서 제목과 DOI가 구분됩니다. |
 | Publication → Conference Papers | [학회 논문 원본](pages/conference.md) | 국제·국내 학회 중 해당 제목 아래에 기존 형식으로 `1.` 항목을 추가합니다. |
-| Publication → Journal (arXiv·준비 중) | [논문 원본](pages/publication.md) | `### Papers in ArXiv` 또는 `### Papers in Preparation` 아래에 추가합니다. Journal의 카테고리에서 각각 선택할 수 있습니다. |
+| Publication → Journal (arXiv·준비 중) | [논문 원본](pages/journal.md) | `### Papers in ArXiv` 또는 `### Papers in Preparation` 아래에 추가합니다. Journal의 카테고리에서 각각 선택할 수 있습니다. |
 | Publication → Patent | [특허 원본](pages/patent.md) | `### Patent` 아래에 `1. 발명자, 특허명(번호), 연도` 형식으로 추가합니다. |
 | Board → Notice | [공지 폴더](_boards/) | 기존 공지를 복사해 새 파일명으로 저장하고 제목·작성자·날짜·본문을 수정합니다. 날짜는 `YYYY-MM-DD`, 레이아웃은 `boarddetail`입니다. 상단 고정 공지에는 `sticky: true`를 넣습니다. |
 | Board → Gallery | [갤러리 글](_gallery/), [사진 폴더](assets/img/Gallery/) | 사진 폴더에 행사별 폴더를 만들어 사진을 올립니다. 기존 갤러리 글을 복사해 제목·날짜·작성자를 수정합니다. 상단의 `img`에는 `행사폴더/대표사진.jpg`, 본문의 각 사진에는 `/assets/img/Gallery/행사폴더/사진.jpg`를 입력합니다. |
