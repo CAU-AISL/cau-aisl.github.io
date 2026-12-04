@@ -62,6 +62,13 @@
 
   const publications = document.querySelector('[data-publications]');
   if (publications) {
+    if (publications.dataset.legacyPatentUrl) {
+      const redirectPatent = () => {
+        if (location.hash === '#patent') location.replace(publications.dataset.legacyPatentUrl);
+      };
+      window.addEventListener('hashchange', redirectPatent);
+      redirectPatent();
+    }
     const source = publications.querySelector('.publication-source');
     const search = publications.querySelector('[data-paper-search]');
     const category = publications.querySelector('[data-paper-category]');
@@ -109,9 +116,9 @@
       }
     }
     if (papers.length) {
-      const tabs = publications.querySelectorAll('.publication-tabs a');
-      const conference = tabs[1].hasAttribute('aria-current');
-      let activeGroups;
+      category.add(new Option('All publications', 'all'));
+      for (const item of groups) category.add(new Option(item.label, item.id));
+      if (!category.hidden) category.value = groups[0].id;
       source.classList.add('is-enhanced');
       publications.querySelector('.publication-search').hidden = false;
       publications.querySelector('.publication-filter').hidden = false;
@@ -119,7 +126,7 @@
       const render = () => {
         const query = search.value.trim().toLocaleLowerCase();
         const matching = papers.filter(paper =>
-          (category.value === 'all' ? activeGroups.some(item => item.id === paper.group) : category.value === paper.group)
+          (category.value === 'all' || category.value === paper.group)
           && paper.search.includes(query));
         const total = Math.max(1, Math.ceil(matching.length / perPage));
         currentPage = Math.min(currentPage, total);
@@ -136,26 +143,7 @@
       };
       search.addEventListener('input', () => { currentPage = 1; render(); });
       category.addEventListener('change', () => { currentPage = 1; render(); });
-      const applyHash = () => {
-        const isPatent = !conference && location.hash === '#patent';
-        activeGroups = groups.filter(item => /^patents?$/i.test(item.label) === isPatent);
-        category.hidden = isPatent;
-        category.labels[0].hidden = isPatent;
-        category.replaceChildren(new Option('All publications', 'all'));
-        for (const item of activeGroups) {
-          category.add(new Option(item.label, item.id));
-        }
-        if (!isPatent && activeGroups.length) category.value = activeGroups[0].id;
-        const activeTab = tabs[isPatent ? 2 : conference ? 1 : 0];
-        tabs.forEach(tab => tab.removeAttribute('aria-current'));
-        activeTab.setAttribute('aria-current', 'page');
-        publications.querySelector('.publication-toolbar h2').textContent = activeTab.textContent;
-        search.value = '';
-        currentPage = 1;
-        render();
-      };
-      window.addEventListener('hashchange', applyHash);
-      applyHash();
+      render();
     }
   }
 

@@ -3,14 +3,14 @@ layout: default
 title: Publication
 ---
 {% include page-title.html %}
-<div class="editorial-page publications-page" data-publications>
+<div class="editorial-page publications-page" data-publications{% if page.title == 'Publication' %} data-legacy-patent-url="{{ '/Patent' | relative_url }}"{% endif %}>
     <nav class="publication-tabs" aria-label="Publication pages">
       <a href="{{ '/Publication' | relative_url }}"{% if page.title == 'Publication' %} aria-current="page"{% endif %}>Journal</a>
       <a href="{{ '/Conference' | relative_url }}"{% if page.title == 'Conference' %} aria-current="page"{% endif %}>Conference</a>
-      <a href="{{ '/Publication' | relative_url }}#patent">Patent</a>
+      <a href="{{ '/Patent' | relative_url }}"{% if page.title == 'Patent' %} aria-current="page"{% endif %}>Patent</a>
     </nav>
     <div class="publication-toolbar">
-      <h2>{% if page.title == 'Conference' %}Conference{% else %}Journal{% endif %}</h2>
+      <h2>{% if page.title == 'Publication' %}Journal{% else %}{{ page.title }}{% endif %}</h2>
       <label class="publication-search" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg>
         <span class="aisl-sr-only">Search by title, author, or keyword</span>
@@ -18,8 +18,8 @@ title: Publication
       </label>
     </div>
     <div class="publication-filter" hidden>
-      <label for="paper-category">Category</label>
-      <select id="paper-category" data-paper-category></select>
+      <label for="paper-category"{% if page.title == 'Patent' %} hidden{% endif %}>Category</label>
+      <select id="paper-category" data-paper-category{% if page.title == 'Patent' %} hidden{% endif %}></select>
       <p class="publication-count" aria-live="polite" data-paper-count></p>
     </div>
     {% if page.content.size <=1  %}
