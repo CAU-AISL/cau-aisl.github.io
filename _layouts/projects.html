@@ -3,7 +3,7 @@ layout: default
 ---
 {% include page-title.html %}
 <div class="editorial-page projects-page">
-  {% for group in site.data.projects %}
+  {% for group in page.projects %}
   <section class="project-group" aria-labelledby="project-group-{{ forloop.index }}">
     <div class="section-heading">
       <span class="section-number" aria-hidden="true">0{{ forloop.index }}</span>
