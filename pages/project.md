@@ -24,6 +24,11 @@ projects:
         sponsor: 재사용 무인우주비행체 특화연구센터
         title: 재사용 무인 우주비행체의 다목적 궤적설계 연구
         period: 2025.01 – 2028.12
+      - agency: NRF
+        sponsor: 과학기술정보통신부 기초연구사업
+        title: 멀티모달 모핑 로봇의 안전 운용을 위한 물리-데이터 융합 시스템 학습 연구
+        title_lang: en
+        period: 2026.09 – 2027.08
       - agency: BK21
         sponsor: 한국연구재단
         title: BK 21 Research and Education Center for Intelligent Wearable Robots
@@ -33,12 +38,12 @@ projects:
     caption: Completed research projects
     projects:
       - agency: NRF
-        sponsor: 한국연구재단
+        sponsor: 과학기술정보통신부 기초연구사업
         title: Study on Learning-Based Control with Domain-Information Incorporation for Autonomous and Intelligent Systems
         title_lang: en
         period: 2023.06 – 2025.02
       - agency: NRF
-        sponsor: Cranfield University (UK)
+        sponsor: 인터네셔널모빌리티 사업
         title: International Collaboration Project with Cranfield Univ. (NRF International Mobility Project)
         title_lang: en
         period: 2023.10 – 2024.09
