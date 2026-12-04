@@ -117,6 +117,14 @@ members:
       * Research Interests: Reinforcement Learning
 
       * Contacts: hansusu1411@gmail.com
+  - name: 전세희 (Sehui Jeon)
+    group: Graduate
+    image: People/SehuiJeon.jpg
+    bio: |
+      * **2026. 09 - Present**: MS student (CAU 27a) Mechanical Engineering, Chung-Ang University, Seoul, Korea
+      * **2020. 03 - 2026. 08**: B.S. Department of Mechanical and Electronics Engineering, Hansung University, Seoul, Korea
+      * Research Interests: Control allocation
+      * Contacts: [jksyt@naver.com](mailto:jksyt@naver.com)
   - name: 민경환 (Kyunghwan Min)
     group: Undergraduate
     image: People/KyunghwanMin.png
@@ -126,6 +134,25 @@ members:
       * Research Interests: Robot Control
 
       * Contacts: kevin0336@cau.ac.kr
+  - name: 지용민 (Yongmin Ji)
+    group: Undergraduate
+    image: People/YongminJi.jpg
+    bio: |
+      * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
+      * Research Interests: Robot Learning-based Control
+      * Contacts: [skydragon03@cau.ac.kr](mailto:skydragon03@cau.ac.kr)
+  - name: 박재서 (Jaeseo Park)
+    group: Undergraduate
+    image: People/JaeseoPark.jpg
+    bio: |
+      * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
+  - name: 이윤상 (Yunsang Lee)
+    group: Undergraduate
+    image: People/YunsangLee.jpg
+    bio: |
+      * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
+      * Research Interests: Humanoid Robot Hardware Design, Fabrication, and Mechanical Analysis
+      * Contacts: [yunsang0807@gmail.com](mailto:yunsang0807@gmail.com)
 alumni:
   - name: 김영호 (Yeongho Kim)
     bio: |
