@@ -136,7 +136,7 @@ members:
       * Contacts: kevin0336@cau.ac.kr
   - name: 지용민 (Yongmin Ji)
     group: Undergraduate
-    image: People/YongminJi.jpg
+    image: People/YongminJi-square.jpg
     bio: |
       * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
       * Research Interests: Robot Learning-based Control
@@ -148,7 +148,7 @@ members:
       * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
   - name: 이윤상 (Yunsang Lee)
     group: Undergraduate
-    image: People/YunsangLee.jpg
+    image: People/YunsangLee-square.jpg
     bio: |
       * **2022. 03 - Present**: B.S. Mechanical Engineering, Chung-Ang University, Seoul, Korea
       * Research Interests: Humanoid Robot Hardware Design, Fabrication, and Mechanical Analysis
