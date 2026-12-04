@@ -10,7 +10,7 @@ header: Publication
 
 ### International Journals
 
-1. Hongryeol Yoon, SuHyeong Yu, Woochul Nam, and Seokwon Lee, "Hierarchical Safety-Aware Coordination and Control for Connectivity-Preserving Cooperative Multi-UAV Navigation​" Aerospace, 2026, Accepted for publication.
+1. Hongryeol Yoon, SuHyeong Yu, Woochul Nam, and Seokwon Lee, "Hierarchical Safety-Aware Coordination and Control for Connectivity-Preserving Cooperative Multi-UAV Navigation​" Aerospace, Vol. 13, No. 10, 2026, 969. (doi: 10.3390/aerospace13100969)
 
 1. Jonghyun Woo, Jongho Park, and Seokwon Lee, "Reactive Collision Avoidance for Small Unmanned Aerial Robots Using Probabilistic Ellipsoidal Geometry and Bi-Directional Collision Cone" Nonlinear Dynamics, Vol 114, 2026, 613. (doi: 10.1007/s11071-026-12471-2)
 
