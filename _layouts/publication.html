@@ -5,12 +5,12 @@ title: Publication
 {% include page-title.html %}
 <div class="editorial-page publications-page" data-publications>
     <nav class="publication-tabs" aria-label="Publication pages">
-      <a href="{{ '/Publication' | relative_url }}"{% if page.title == 'Publication' %} aria-current="page"{% endif %}>Journals</a>
-      <a href="{{ '/Conference' | relative_url }}"{% if page.title == 'Conference' %} aria-current="page"{% endif %}>Conference Papers</a>
-      <a href="{{ '/Publication' | relative_url }}#other-papers">Others</a>
+      <a href="{{ '/Publication' | relative_url }}"{% if page.title == 'Publication' %} aria-current="page"{% endif %}>Journal</a>
+      <a href="{{ '/Conference' | relative_url }}"{% if page.title == 'Conference' %} aria-current="page"{% endif %}>Conference</a>
+      <a href="{{ '/Publication' | relative_url }}#patent">Patent</a>
     </nav>
     <div class="publication-toolbar">
-      <h2>{% if page.title == 'Conference' %}Conference Papers{% else %}Journals{% endif %}</h2>
+      <h2>{% if page.title == 'Conference' %}Conference{% else %}Journal{% endif %}</h2>
       <label class="publication-search" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg>
         <span class="aisl-sr-only">Search by title, author, or keyword</span>

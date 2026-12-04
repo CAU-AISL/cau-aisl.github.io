@@ -109,22 +109,18 @@
       }
     }
     if (papers.length) {
-      const all = element('option', '', 'All publications');
-      all.value = 'all';
-      category.append(all);
-      for (const item of groups) {
-        const option = element('option', '', item.label);
-        option.value = item.id;
-        category.append(option);
-      }
-      category.value = groups[0].id;
+      const tabs = publications.querySelectorAll('.publication-tabs a');
+      const conference = tabs[1].hasAttribute('aria-current');
+      let activeGroups;
       source.classList.add('is-enhanced');
       publications.querySelector('.publication-search').hidden = false;
       publications.querySelector('.publication-filter').hidden = false;
 
       const render = () => {
         const query = search.value.trim().toLocaleLowerCase();
-        const matching = papers.filter(paper => (category.value === 'all' || category.value === paper.group) && paper.search.includes(query));
+        const matching = papers.filter(paper =>
+          (category.value === 'all' ? activeGroups.some(item => item.id === paper.group) : category.value === paper.group)
+          && paper.search.includes(query));
         const total = Math.max(1, Math.ceil(matching.length / perPage));
         currentPage = Math.min(currentPage, total);
         const visible = new Set(matching.slice((currentPage - 1) * perPage, currentPage * perPage));
@@ -137,21 +133,25 @@
           render();
           publications.querySelector('.publication-toolbar').scrollIntoView({ block: 'start' });
         });
-        const isOther = groups.find(item => item.id === category.value)?.label.match(/arxiv|preparation/i);
-        const tabs = publications.querySelectorAll('.publication-tabs a');
-        const conference = /\/Conference\/?$/.test(location.pathname);
-        tabs.forEach(tab => tab.removeAttribute('aria-current'));
-        tabs[isOther ? 2 : conference ? 1 : 0].setAttribute('aria-current', 'page');
-        publications.querySelector('.publication-toolbar h2').textContent = isOther ? 'Other Papers' : conference ? 'Conference Papers' : 'Journals';
       };
       search.addEventListener('input', () => { currentPage = 1; render(); });
       category.addEventListener('change', () => { currentPage = 1; render(); });
       const applyHash = () => {
-        if (location.hash === '#other-papers') {
-          const others = groups.find(item => /arxiv|preparation/i.test(item.label));
-          if (others) category.value = others.id;
-          currentPage = 1;
+        const isPatent = !conference && location.hash === '#patent';
+        activeGroups = groups.filter(item => /^patents?$/i.test(item.label) === isPatent);
+        category.hidden = isPatent;
+        category.labels[0].hidden = isPatent;
+        category.replaceChildren(new Option('All publications', 'all'));
+        for (const item of activeGroups) {
+          category.add(new Option(item.label, item.id));
         }
+        if (!isPatent && activeGroups.length) category.value = activeGroups[0].id;
+        const activeTab = tabs[isPatent ? 2 : conference ? 1 : 0];
+        tabs.forEach(tab => tab.removeAttribute('aria-current'));
+        activeTab.setAttribute('aria-current', 'page');
+        publications.querySelector('.publication-toolbar h2').textContent = activeTab.textContent;
+        search.value = '';
+        currentPage = 1;
         render();
       };
       window.addEventListener('hashchange', applyHash);

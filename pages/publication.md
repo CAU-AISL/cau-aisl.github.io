@@ -105,6 +105,7 @@ header: Publication
 1. Hongryeol Yoon, Hansu Kim, Seokwon Lee, "Uni-SPINAL: A Unified Framework for Humanoid Safety via Arm-Leg Cooperative Policy Learning", In preparation.
 
 ### Patent
+
 1. 이석원, 김한수, 윤홍렬, 휴머노이드 로봇의 위험 인지형 통합 제어 시스템, 장치, 방법 및 컴퓨터 프로그램(10-2026-0189346), 2026년
 1. 이석원, 우종현, 확률적 타원체 기하학 및 양방향 충돌 원뿔을 이용한 무인 항공기의 반응형 충돌 회피 시스템, 방법, 경계 상자 생성 방법, 회피 조준점 도출 방법, 다중 장애물 회피 제어 방법 및 이를 실행하는 컴퓨터 프로그램(10-2026-0166005), 2026년
 1. 이석원, 김한수, 윤홍렬, 민경환, 물리 지식 유도형 신경망 기반 로봇 매니퓰레이터의 마찰보상 제어 시스템(10-2026-0189379), 2026년
