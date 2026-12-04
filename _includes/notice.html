@@ -10,7 +10,7 @@
                     <th scope="col" class="th-date">작성날짜</th>
                 </tr>
             </thead>
-            {% assign sticky_posts = site.boards | where: "sticky", true %}
+            {% assign sticky_posts = site.pages | where: 'layout', 'boarddetail' | where: "sticky", true %}
             {% for post in sticky_posts %}
                 <tr class="stricky">
                     <td> <span class="wr-notice"></span> </td>

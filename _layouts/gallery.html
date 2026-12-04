@@ -5,7 +5,7 @@ title: Gallery
 {% include page-title.html %}
 <div class="editorial-page moments-page">
   <div class="moments-grid">
-    {% assign sorted_gallery = site.gallery | sort: 'date' | reverse %}
+    {% assign sorted_gallery = site.pages | where: 'layout', 'gallerydetail' | sort: 'date' | reverse %}
     {% for gallery in sorted_gallery %}
     <article class="moment-card">
       <a href="{{ gallery.url | relative_url }}">
