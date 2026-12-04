@@ -12,14 +12,14 @@ projects:
         sponsor: 국토교통부 과학기술 신진연구자 지원사업
         title: 도심항공교통(UAM) 모빌리티의 급천이 구간 안전운용을 위한 안전지향 비행제어 알고리즘 개발
         period: 2026.04 – 2028.12
-      - agency: MOTIE
-        sponsor: 산업통상자원부
-        title: 도심항공교통 체계 구축을 위한 무인항공기 충돌회피 기술 개발
-        period: 2025.04 – 2028.12
-      - agency: ADD
+      - agency: TDRC 
         sponsor: 광역방어 특화연구센터
         title: 고고도방어 유도제어기술 연구
         period: 2024.05 – 2027.02
+      - agency: IITP
+        sponsor: 디지털혁신기술국제공동연구사업
+        title: 조작로봇 학습 데이터 확보를 위한 생체역학·손협응모드 기반 힘·모션 추정 모델 개발
+        period: 2026.07 – 2028.12
       - agency: RAPA
         sponsor: 재사용 무인우주비행체 특화연구센터
         title: 재사용 무인 우주비행체의 다목적 궤적설계 연구
@@ -37,9 +37,17 @@ projects:
         title: Study on Learning-Based Control with Domain-Information Incorporation for Autonomous and Intelligent Systems
         title_lang: en
         period: 2023.06 – 2025.02
-      - agency: NIM
+      - agency: NRF
         sponsor: Cranfield University (UK)
         title: International Collaboration Project with Cranfield Univ. (NRF International Mobility Project)
         title_lang: en
         period: 2023.10 – 2024.09
+      - agency: MOTIE
+        sponsor: 산업통상자원부
+        title: 도심항공교통 체계 구축을 위한 무인항공기 충돌회피 기술 개발
+        period: 2025.04 – 2025.12
+      - agency: ANCHOR
+        sponsor: 서울 앵커사업단 산학연공동 기술개발 과제
+        title: 우주탐사 이동로봇 디지털트윈 및 AI 융합 제어
+        period: 2026.06 – 2026.11
 ---
