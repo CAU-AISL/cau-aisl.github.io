@@ -16,7 +16,7 @@ title: People
       <div class="people-profile-contact"><span>E-mail.</span> {% for email in professor.emails %}{% unless forloop.first %} <span class="people-email-separator">/</span> {% endunless %}<a href="mailto:{{ email | escape }}">{{ email | escape }}</a>{% endfor %}</div>
     </section>
     <article class="people-cv">
-      {{ content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
+      {{ professor.bio | markdownify | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
     </article>
   </div>
 </div>

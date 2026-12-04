@@ -8,7 +8,7 @@
 
 | 메뉴 | 수정할 파일 | 추가·수정 방법 |
 |---|---|---|
-| People → Professor | [구성원 편집](pages/people.md) | 상단 professor에서 이름·사진·소속·이메일을, 하단 본문에서 학력과 경력을 수정합니다. |
+| People → Professor | [구성원 편집](pages/people.md) | professor에서 이름·사진·소속·이메일을 수정하고, 같은 항목의 bio에서 학력·경력·학회 활동을 수정합니다. |
 | People → Member | [구성원 편집](pages/people.md) | members에서 한 사람의 항목을 복사해 이름·사진·소개를 수정합니다. group은 Graduate 또는 Undergraduate입니다. |
 | People → Alumni | [구성원 편집](pages/people.md) | alumni에서 이름과 소개를 수정합니다. 졸업 시 members의 항목을 alumni로 옮기고 소개를 갱신합니다. |
 | Research | [연구 분야 목록](pages/research.md) | 연구 분야를 추가할 때는 `- id:`로 시작하는 블록 전체를 복사하고 고유한 ID, 제목, 이미지 경로·설명, 세부 주제를 바꿉니다. 한 분야에 세부 주제만 추가할 때는 `topics` 아래의 `title`·`description` 한 쌍을 복사합니다. 첫 화면의 연구 카드는 별도로 [홈 레이아웃](_layouts/home.html)에서 수정합니다. |
