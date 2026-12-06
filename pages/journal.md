@@ -88,13 +88,13 @@ header: Publication
 
 1. Seokwon Lee and HyukJae Choe, "Closed-Form Acceleration Feasibility for Identical-Speed Aerial Rendezvous via Deviated Pursuit Guidance," IEEE Transactions on Aerospace and Electronic Systems, Under review.
 
-1. Hanna Lee, Jinrae Kim, Seokwon Lee, and Youdan Kim, "Unified Trajectory Tracking Control of VTOL Fixed-Wing UAV Based on Generalized Extended State Observer," Journal of the Franklin Institute, Under review.
+1. Hanna Lee, Jinrae Kim, Seokwon Lee, and Youdan Kim, "Unified Trajectory Tracking Control of VTOL Fixed-Wing UAV Based on Generalized Extended State Observer," The Aeronautical Journal, Under review.
 
 1. Seokwon Lee, Yeongho Kim, Jonghyun Woo, Namhoon Cho, "Cascaded Control Barrier Functions for Layer-Wise Safety Filtering of Strict-Feedback Nonlinear Systems" International Journal of Robust and Nonlinear Control, Under review.
 
 1. Yeontaek Jung, Jinrae Kim, Youdan Kim, Seokwon Lee, and Jaemyung Ahn, "Multi-stage Midcourse Guidance Ensuring Homing Time for Ballistic Interception,", Aerospace Science and Technology, 2026, Under review.
 
-1. Eunbin Choe, Seokwon Lee, and Giuk Lee, "Force-Sensor-Free Control of Human Robot Interaction Force in Soft Exosuit", Cyborg and Bionic Systems, Under Review.
+1. Eunbin Choe, Seokwon Lee, and Giuk Lee, "Force-Sensor-Free Control of Human Robot Interaction Force in Soft Exosuit", Advanced Intelligent Systems, Under Review.
 
 1. Yoojeong Seo, Seokwon Lee, and Namhoon Cho, "Capturability of Retro-Proportional Navigation Guidance Law Considering Acceleration Limit", In preparation.
 
