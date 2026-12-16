@@ -125,6 +125,13 @@ members:
       * **2020. 03 - 2026. 08**: B.S. Department of Mechanical and Electronics Engineering, Hansung University, Seoul, Korea
       * Research Interests: Control allocation
       * Contacts: [jksyt@naver.com](mailto:jksyt@naver.com)
+  - name: 손원림 (Wonrim Son)
+    group: Graduate
+    image: People/WonrimSon-square.jpg
+    bio: |
+      * **2020. 03 - Present**: B.S. Electro & Mechanical Systems Engineering, Korea University, Sejong, Korea
+      * Research Interests: State Estimation
+      * Contacts: [sonwonlim1022@korea.ac.kr](mailto:sonwonlim1022@korea.ac.kr)
   - name: 민경환 (Kyunghwan Min)
     group: Undergraduate
     image: People/KyunghwanMin.png

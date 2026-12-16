@@ -11,6 +11,7 @@
 .people-portrait { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 460 / 360; margin: 0; color: #5574ad; }
 .people-portrait-orbits { position: absolute; inset: 0; width: 100%; height: 100%; }
 .people-portrait .people-portrait-photo { position: relative; display: block; width: 64%; height: 88%; object-fit: cover; object-position: center 35%; max-width: none; margin: 0; padding: 0; border: 1px solid #738cb4; border-radius: 50%; }
+.people-portrait .people-portrait-photo[src$="-square.jpg"] { height: auto; aspect-ratio: 1; }
 .people-profile-intro { position: relative; padding: 20px 26px 30px 0; margin-bottom: 30px; }
 .people-profile-intro::before { content: ''; position: absolute; left: -29px; top: 26px; bottom: 24px; width: 1px; background: var(--people-rule); }
 .people-profile-intro::after { content: '✧'; position: absolute; left: -39px; top: 45%; width: 21px; text-align: center; font-size: 25px; line-height: 1; color: #5574ad; background: #fff; }
