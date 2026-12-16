@@ -30,6 +30,7 @@ permalink: /Boards/
 
 ## 갤러리
 
+- [2026년 11월 10일 항공우주학회 추계학술대회](board/gallery/26_11_10.md)
 - [2026년 08월 IFAC WC](board/gallery/26_08_28.md)
 - [2026년 06월 26일 항공우주학회 우주학술대회](board/gallery/26_06_26.md)
 - [2026년 05월 28일 오픈랩](board/gallery/26_05_28.md)
