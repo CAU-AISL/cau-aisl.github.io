@@ -4,6 +4,7 @@ title: Gallery
 ---
 {% include page-title.html %}
 <div class="editorial-page moments-page">
+  {% include board-navigation.html %}
   <div class="moments-grid">
     {% assign sorted_gallery = site.pages | where: 'layout', 'gallerydetail' | sort: 'date' | reverse %}
     {% for gallery in sorted_gallery %}
